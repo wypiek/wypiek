@@ -3,21 +3,17 @@
 ![Commit board animation](https://raw.githubusercontent.com/wypiek/commitboard-animations/output/marquee-dark.svg)
 
 
-# 🍞 wypiek
-
-### small batches. clean code. crispy edges.
+# m5rcel
 
 **A little corner of GitHub where ideas rise and projects come out of the oven.**
 
-[![Made in Poland](https://img.shields.io/badge/BAKED%20IN-POLAND-BB753F?style=for-the-badge&labelColor=30251F)](https://github.com/wypiek)
-[![Open source](https://img.shields.io/badge/RECIPE-OPEN%20SOURCE-E8C59B?style=for-the-badge&labelColor=30251F&color=AB714A)](https://github.com/wypiek?tab=repositories)
-[![Fresh code](https://img.shields.io/badge/STATUS-FRESH%20FROM%20THE%20OVEN-7F9A6A?style=for-the-badge&labelColor=30251F)](https://github.com/wypiek?tab=activity)
+[![From Poland](https://img.shields.io/badge/FROM-POLAND-BB753F?style=for-the-badge&labelColor=30251F)](https://github.com/wypiek)
 
 </div>
 
 ---
 
-### 🥐 hey, i'm wypiek <small>(also known as m5rcel)</small>
+### 🥐 hey, i'm m5rcel <small>(also known as wypiek)</small>
 
 I'm a developer from **Poland** who likes building things from scratch, breaking them by accident, and figuring out how to make them better.
 
@@ -52,35 +48,9 @@ I like software that's **fast, lightweight, useful, and fun to make**.
 
 </div>
 
----
+### 📜 my quote
 
-### 🥖 today's specials
-
-| From the oven | What's inside |
-| :-- | :-- |
-| **Handmade tools** | Small, practical utilities with no unnecessary fluff. |
-| **Self-hosted goodies** | Software you can run and control yourself. |
-| **Web experiments** | Interfaces, weird ideas, and the occasional nostalgic design. |
-| **Systems tinkering** | Linux, low-level stuff, and seeing how things work. |
-
-### 🧑‍🍳 the baker's terminal
-
-```console
-$ whoami
-m5rcel
-
-$ cat interests.txt
-linux  html  web
-
-$ oven --status
-[##########] freshly baked ideas, coming right up
-```
-
-### 📜 house recipe
-
-> **Start simple. Make it work. Keep it light. Give it character.**
->
-> And if it breaks, call it an experimental batch.
+> **make shit happen, even if it's made with AI. and if it breaks, call Claude in**
 
 ---
 
@@ -90,6 +60,6 @@ $ oven --status
 
 [**Browse the fresh bakes →**](https://github.com/wypiek?tab=repositories)
 
-<sub>Made with ☕, curiosity, and an unreasonable amount of bread puns.</sub>
+<sub>Made with <3 by me</sub>
 
 </div>
